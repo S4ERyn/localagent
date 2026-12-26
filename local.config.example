@@ -1,0 +1,34 @@
+{
+  "LocalAgent": {
+    "ListenUrls": {
+      "http": "http://localhost:5070",
+      "https": "https://localhost:7122;http://localhost:5070"
+    }
+  },
+  "HomeAgent": {
+    "ListenUrl": "http://localhost:5000"
+  },
+  "Ollama": {
+    "BaseUrl": "http://localhost:11434/"
+  },
+  "ToolApi": {
+    "BaseUrl": "http://localhost:5000/"
+  },
+  "Speech": {
+    "Endpoint": "http://localhost:5002/api/tts",
+    "SpeakerId": "REPLACE_ME",
+    "OutputPath": "audio/latest.wav"
+  },
+  "Assistant": {
+    "PronunciationName": "",
+    "PronunciationValue": ""
+  },
+  "Lights": {
+    "livingroom": "http://livingroom-device.example:49153/upnp/control/basicevent1",
+    "bedroom": "http://bedroom-device.example:49153/upnp/control/basicevent1"
+  },
+  "Weather": {
+    "Endpoint": "https://api.weather.gov/points/0,0",
+    "UserAgent": "HomeAgent.Api/1.0"
+  }
+}

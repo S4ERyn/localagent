@@ -1,0 +1,8 @@
+local.config
+prompt.local.json
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+/data/
+/audio/
