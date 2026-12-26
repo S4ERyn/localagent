@@ -1,5 +1,7 @@
 # LocalAgent
-## Qwen 2.5 3B -- Coqui server runs in parallel with acceleration on WSL with custom vocoder to WAV => Wmplayer.exe
+## Qwen 2.5 3B -- 
+Coqui server runs in parallel with acceleration on WSL with custom vocoder to WAV => Wmplayer.exe
+
 ## Local configuration
 
 Copy `local.config.example` to `local.config` at the solution root and fill in
