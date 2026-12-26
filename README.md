@@ -20,7 +20,8 @@ Commit the example, not `local.config`, `prompt.local.json`, `data\`, or
 `audio\`. The example uses placeholder devices and weather coordinates and
 binds HomeAgent to loopback.
 
-
+## Notes on execution
+Manually start HomeAgent.Api on target computer, set IPs as needed for devices
 
 ## Saved memories
 
