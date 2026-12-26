@@ -1,5 +1,5 @@
 # LocalAgent
-
+## Qwen 2.5 3B -- Coqui server runs in parallel with acceleration on WSL with custom vocoder to WAV => Wmplayer.exe
 ## Local configuration
 
 Copy `local.config.example` to `local.config` at the solution root and fill in
@@ -17,6 +17,8 @@ This file is not copied to build or publish output.
 Commit the example, not `local.config`, `prompt.local.json`, `data\`, or
 `audio\`. The example uses placeholder devices and weather coordinates and
 binds HomeAgent to loopback.
+
+
 
 ## Saved memories
 
